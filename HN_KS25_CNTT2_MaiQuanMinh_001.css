@@ -1,0 +1,36 @@
+body {
+    font-family: Arial;
+    background-color: #fbf5de;
+    margin: 0;
+    padding: 0;
+}
+.grettings {
+    color: black;
+    text-align: center;
+}
+.menu {
+    background-color: rgb(96, 0, 0);
+    color:rgb(205, 146, 36)
+}
+.title {
+    text-align: center;
+}
+.section h2 {
+    color: rgb(197, 0, 0);
+}
+.section th {
+    background-color: #b70000;
+    color: white
+}
+.section td {
+    color: black;
+    background-color: white;
+}
+.section {
+    background: #ffffff;
+    border: 3px solid #FBC02D;
+    border-radius: 10px;
+    padding: 20px 20px 25px;
+    margin: 18px 0;
+    box-shadow: 0 5px 0 rgba(251, 192, 45, 0.65);
+}
